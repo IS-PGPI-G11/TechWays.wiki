@@ -3,9 +3,9 @@
 **Projecto**: Patinetsi
 **Fecha**: 20/11/21
 
-| ID | Summary | Description | Priority | Story | Status |
-| --- | --- | --- | --- | --- | --- |
-| 1 | Summary | Description | Priority | Story | Status |
+| ID | Issue | Summary | Description | Priority | Story | Status |
+| --- | --- | --- | --- | --- | --- |  --- |
+| 1 | #X | Summary | Description | Priority | Story | Status |
 
 
 
